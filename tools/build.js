@@ -47,6 +47,8 @@ for (const ic of icons) {
   /* זה הבאג שנמצא ב-31.10: id זהה בכל הקבצים שובר קורא מסך כששניים על אותו עמוד */
   if (/<title\b/.test(svg)) fail(`${where}: יש <title> בתוך הציור — הנגישות מגיעה מהמניפסט`);
   if (/\sid="/.test(svg)) fail(`${where}: יש id בתוך הציור — הוא יתנגש בהטמעה`);
+  /* נבדק 31.10: תכונת מצגת על ה-g גוברת על CSS, ואז עובי הקו לא נשלט מבחוץ */
+  if (/stroke-width=/.test(svg)) fail(`${where}: יש stroke-width בתוך הציור — העובי נשלט בצד הצרכן, ב-CSS`);
 
   ic._svg = svg;
 }
@@ -75,7 +77,7 @@ const symbols = icons.map((ic) =>
 /* כשצרכן מבקש מזהה שלא קיים — ריבוע קו ריק, כדי שהעמוד לא ייפער */
 symbols.push(
   `  <symbol id="icon-missing" viewBox="0 0 24 24">\n` +
-  `    <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">` +
+  `    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">` +
   `<rect x="4" y="4" width="16" height="16" rx="3"/></g>\n  </symbol>`
 );
 
@@ -167,7 +169,7 @@ const sheet = `<!doctype html>
   .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
   .cell{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;
         padding:18px 14px;display:flex;gap:14px;align-items:center}
-  .icon{width:34px;height:34px;flex:0 0 auto;color:var(--icon)}
+  .icon{width:34px;height:34px;flex:0 0 auto;color:var(--icon);stroke-width:1.6}
   figcaption{display:flex;flex-direction:column;font-size:14px;min-width:0}
   figcaption b{font-size:16px}
   figcaption code{color:#4a5a6b;font-size:12.5px}

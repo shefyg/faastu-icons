@@ -55,7 +55,8 @@ fetch(BASE + "sprite.svg")
 // ואז, לכל אייקון:
 // &lt;svg class="icon" aria-label="Video" role="img"&gt;&lt;use href="#icon-video"&gt;&lt;/use&gt;&lt;/svg&gt;
 //
-// הצבע נשלט ב-CSS:  .icon { width:20px; height:20px; color:#5a6472; }</pre>
+// הצבע והעובי נשלטים ב-CSS:
+//   .icon { width:20px; height:20px; color:#5a6472; stroke-width:1.6; }</pre>
 
   <h2>מזהה שלא קיים</h2>
   <div class="card">
@@ -65,7 +66,7 @@ fetch(BASE + "sprite.svg")
   <h2>להוסיף אייקון</h2>
   <div class="card">
     <ol style="margin:0;padding-inline-start:22px">
-      <li>קובץ SVG ל-<code>icons/</code> — קו בלבד, <code>currentColor</code>, בלי <code>&lt;title&gt;</code> ובלי <code>id</code>.</li>
+      <li>קובץ SVG ל-<code>icons/</code> — קו בלבד, <code>currentColor</code>, בלי <code>stroke-width</code>, בלי <code>&lt;title&gt;</code> ובלי <code>id</code>.</li>
       <li>שורה מלאה ל-<code>icons.json</code>.</li>
       <li><code>node tools/build.js</code> — הוא עוצר אם משהו חסר.</li>
       <li>השער: שפי מאשר בעין · שורת מניפסט מלאה · נוגה בודקת ניגודיות ו-375px.</li>
