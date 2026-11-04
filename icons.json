@@ -94,10 +94,10 @@
       "family": "subject",
       "aria": "Teacher and mentor",
       "tag_ids": [],
-      "version": 0,
-      "status": "pending",
-      "file": "",
-      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+      "version": 1,
+      "status": "active",
+      "file": "icons/teaching.png",
+      "color": "#f7e3a8"
     },
     {
       "id": "daily-walk",
@@ -106,10 +106,10 @@
       "family": "subject",
       "aria": "Daily walk",
       "tag_ids": [],
-      "version": 0,
-      "status": "pending",
-      "file": "",
-      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+      "version": 1,
+      "status": "active",
+      "file": "icons/daily-walk.png",
+      "color": "#cfe8c9"
     },
     {
       "id": "daily-journal",
@@ -118,10 +118,10 @@
       "family": "subject",
       "aria": "Daily journal",
       "tag_ids": [],
-      "version": 0,
-      "status": "pending",
-      "file": "",
-      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+      "version": 1,
+      "status": "active",
+      "file": "icons/daily-journal.png",
+      "color": "#f3cfd9"
     },
     {
       "id": "books",
@@ -130,10 +130,10 @@
       "family": "subject",
       "aria": "Books",
       "tag_ids": [],
-      "version": 0,
-      "status": "pending",
-      "file": "",
-      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+      "version": 1,
+      "status": "active",
+      "file": "icons/books.png",
+      "color": "#e5dfd4"
     },
     {
       "id": "podcasts",
@@ -142,10 +142,10 @@
       "family": "subject",
       "aria": "Podcasts",
       "tag_ids": [],
-      "version": 0,
-      "status": "pending",
-      "file": "",
-      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+      "version": 1,
+      "status": "active",
+      "file": "icons/podcasts.png",
+      "color": "#b8d8ee"
     },
     {
       "id": "networking",
@@ -154,10 +154,10 @@
       "family": "subject",
       "aria": "Networking, organisations and groups",
       "tag_ids": [],
-      "version": 0,
-      "status": "pending",
-      "file": "",
-      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+      "version": 1,
+      "status": "active",
+      "file": "icons/networking.png",
+      "color": "#d9c7e8"
     }
   ]
 }
