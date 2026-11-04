@@ -15,7 +15,9 @@
       "meaning": "A play button — moving pictures you watch",
       "family": "type",
       "aria": "Video",
-      "tag_ids": ["video"],
+      "tag_ids": [
+        "video"
+      ],
       "version": 1,
       "status": "active",
       "file": "icons/video.svg"
@@ -26,7 +28,9 @@
       "meaning": "A microphone on a stand — something you listen to",
       "family": "type",
       "aria": "Podcast",
-      "tag_ids": ["podcast"],
+      "tag_ids": [
+        "podcast"
+      ],
       "version": 1,
       "status": "active",
       "file": "icons/podcast.svg"
@@ -37,7 +41,9 @@
       "meaning": "A page of text — something you read",
       "family": "type",
       "aria": "Article",
-      "tag_ids": ["article"],
+      "tag_ids": [
+        "article"
+      ],
       "version": 1,
       "status": "active",
       "file": "icons/article.svg"
@@ -48,7 +54,9 @@
       "meaning": "An open book — a long read",
       "family": "type",
       "aria": "Book",
-      "tag_ids": ["book"],
+      "tag_ids": [
+        "book"
+      ],
       "version": 1,
       "status": "active",
       "file": "icons/book.svg"
@@ -59,7 +67,9 @@
       "meaning": "A clapperboard over a screen — a film or a series",
       "family": "type",
       "aria": "Film or series",
-      "tag_ids": ["screen"],
+      "tag_ids": [
+        "screen"
+      ],
       "version": 1,
       "status": "active",
       "file": "icons/screen.svg"
@@ -70,10 +80,84 @@
       "meaning": "A gamepad — something you play",
       "family": "type",
       "aria": "Game",
-      "tag_ids": ["game"],
+      "tag_ids": [
+        "game"
+      ],
       "version": 1,
       "status": "active",
       "file": "icons/game.svg"
+    },
+    {
+      "id": "teaching",
+      "name": "Teacher and mentor",
+      "meaning": "לוח או מסך עם מישהו מסביר ליד — הרגע שבו מישהו אחר מבין",
+      "family": "subject",
+      "aria": "Teacher and mentor",
+      "tag_ids": [],
+      "version": 0,
+      "status": "pending",
+      "file": "",
+      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+    },
+    {
+      "id": "daily-walk",
+      "name": "Daily walk",
+      "meaning": "זוג נעלי הליכה בתנועה, או שביל שמתפתל — הליכה, לא ריצה ולא ספורט",
+      "family": "subject",
+      "aria": "Daily walk",
+      "tag_ids": [],
+      "version": 0,
+      "status": "pending",
+      "file": "",
+      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+    },
+    {
+      "id": "daily-journal",
+      "name": "Daily journal",
+      "meaning": "מחברת פתוחה עם עט — כתיבה יומית, לא ספר ולא מסמך",
+      "family": "subject",
+      "aria": "Daily journal",
+      "tag_ids": [],
+      "version": 0,
+      "status": "pending",
+      "file": "",
+      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "meaning": "ערימת ספרים עם אוזניות לידה — קריאה והאזנה באותה נשימה",
+      "family": "subject",
+      "aria": "Books",
+      "tag_ids": [],
+      "version": 0,
+      "status": "pending",
+      "file": "",
+      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+    },
+    {
+      "id": "podcasts",
+      "name": "Podcasts",
+      "meaning": "מיקרופון עם גלי קול — האזנה, לא הקלטה בסטודיו",
+      "family": "subject",
+      "aria": "Podcasts",
+      "tag_ids": [],
+      "version": 0,
+      "status": "pending",
+      "file": "",
+      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
+    },
+    {
+      "id": "networking",
+      "name": "Networking, organisations and groups",
+      "meaning": "כמה דמויות שמחוברות בקווים — אנשים וקבוצות, לא תרשים ארגוני",
+      "family": "subject",
+      "aria": "Networking, organisations and groups",
+      "tag_ids": [],
+      "version": 0,
+      "status": "pending",
+      "file": "",
+      "note": "נוצר על ידי ראין 🎙️ ב-4.11.2026 לדף people/shefy_gur-ary. הדף עולה עם מסגרת אפורה עד שהציור נכנס."
     }
   ]
 }
