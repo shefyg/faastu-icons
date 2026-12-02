@@ -158,17 +158,6 @@
       "status": "active",
       "file": "icons/networking.png",
       "color": "#d9c7e8"
-    },
-    {
-      "id": "tmp-github",
-      "name": "GitHub",
-      "meaning": "חתול-תמנון או ענף שמתפצל — שמירת גרסאות של קוד, לא ענן ולא דיסק",
-      "family": "subject",
-      "aria": "GitHub",
-      "tag_ids": [],
-      "version": 1,
-      "status": "pending",
-      "file": ""
     }
   ]
 }
